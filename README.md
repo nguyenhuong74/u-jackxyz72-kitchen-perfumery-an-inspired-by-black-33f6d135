@@ -8,7 +8,7 @@ An original beginner DIY perfume recipe inspired by the publicly known
 Black Opium notes — black coffee, vanilla, jasmine, orange blossom, pear,
 pink pepper, patchouli and cedar. It is not the proprietary formula.
 
-## The recipe (885 characters, as written to `/output/entry.txt`)
+## The recipe (959 characters, as written to `/output/entry.txt`)
 
 > Kitchen Perfumery: Inspired-by Black Opium
 > An original inspired-by recipe, not the proprietary formula.
@@ -21,15 +21,18 @@ pink pepper, patchouli and cedar. It is not the proprietary formula.
 > Total: 100g (25g fragrance oils/absolutes + 75g alcohol)
 >
 > Steps:
-> 1. Add base, then heart, then top oils to a clean glass bottle; swirl.
-> 2. Pour in the alcohol slowly, cap, and shake gently for 1 minute.
+> 1. Add base, then heart, then top oils to a clean, dry glass bottle;
+>    swirl after each addition.
+> 2. Pour in alcohol slowly, cap tightly, label with the date, shake
+>    gently 1 minute.
 > 3. Macerate in a cool dark place 14 days, shaking daily; then cure
 >    7 more days untouched. Optional: chill 24h and paper-filter.
 > 4. Decant into a spray bottle. Use within 12 months.
 >
 > Safety: patch-test first - spray a little on the inner elbow, wait
-> 24h, and stop if redness or itching appears. Keep away from eyes,
-> flames, children and pets. For external use only.
+> 24h, and stop if redness or itching appears. Never use on broken
+> skin. Keep away from eyes, flames, children and pets. For external
+> use only.
 
 ## Why it works
 
@@ -56,9 +59,10 @@ MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 ```
 
 `main.py` validates before writing: 1–1000 characters, all eight notes
-present, top/heart/base sections, patch-test note, inspired-by disclaimer,
-and gram amounts summing to the stated 100g total. It prints the recipe,
-the character count, and the output path.
+present, top/heart/base/carrier sections, patch-test note, inspired-by
+disclaimer, maceration/cure wording, and the gram amounts parsed from the
+printed recipe itself summing to the stated 100g total. It prints the
+recipe, the character count, and the output path.
 
 ## License
 
